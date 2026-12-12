@@ -310,6 +310,7 @@
     if (!isFinite(la) || !isFinite(ln)) return;
     highlightPin(pressed || null);
     ensureMap();
+    highlightPin(pressed || null);
     if (map) {
       map.flyTo([la, ln], Math.max(z, 15), { duration: 0.65 });
       var mk = pressed && pressed._marker;
@@ -434,6 +435,15 @@
 
   function copy(kind) {
     var text = copyValue(kind);
+    if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () {
+        toast(t('ui.copied'));
+      }, function () {
+        if (legacyCopy(text)) toast(t('ui.copied'));
+        else toast(t('ui.copyFail'));
+      });
+      return;
+    }
     if (legacyCopy(text)) toast(t('ui.copied'));
     else toast(t('ui.copyFail'));
   }
