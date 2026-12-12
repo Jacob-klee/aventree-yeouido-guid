@@ -2,7 +2,7 @@
 
 투숙객에게 보여 드리는 안내 페이지입니다. GitHub Pages로 정적 배포됩니다.
 
-- 주소: <https://jacob-klee.github.io/aventree-yeouido-guide/>
+- 주소: <https://jacob-klee.github.io/aventree-yeouido-guid/>
 - 13개 언어 전환 (KO · EN · JA · ZH · ZH-Hant · ID · DE · MS · FIL · TH · NE · VI · RU)
 - 지도: Leaflet + OpenStreetMap — 확대·이동, 호텔과 주변 16곳 핀·팝업
 - 전화(`tel:`)·지도·택시·배달 등 외부 링크는 확인 창 없이 바로 열립니다.
